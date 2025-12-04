@@ -1,0 +1,13 @@
+# Redirect old post URLs to new format
+/post/*  /posts/:splat/  301
+
+# Redirect media to posts (if anyone had bookmarked it)
+/media  /posts/  301
+/media/  /posts/  301
+
+# Handle non-trailing slash URLs
+/posts  /posts/  301
+/favorites  /favorites/  301
+/about  /about/  301
+/organizations  /organizations/  301
+/give  /give/  301
